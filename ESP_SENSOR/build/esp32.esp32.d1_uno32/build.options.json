@@ -1,0 +1,10 @@
+{
+  "additionalFiles": "..\\..,..\\..,..\\..,..\\..,..\\..",
+  "builtInLibrariesFolders": "C:\\Users\\timva\\AppData\\Local\\Arduino15\\libraries",
+  "compiler.optimization_flags": "-Os",
+  "customBuildProperties": "",
+  "fqbn": "esp32:esp32:d1_uno32:UploadSpeed=921600,CPUFreq=80,FlashFreq=80,PartitionScheme=default,DebugLevel=none,EraseFlash=none",
+  "hardwareFolders": "C:\\Users\\timva\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\4.0.0,C:\\Users\\timva\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\4.0.0",
+  "otherLibrariesFolders": "d:\\Documents\\Arduino\\libraries",
+  "sketchLocation": "D:\\Documents\\GitHub\\ESP-SENSOR\\ESP_SENSOR"
+}
